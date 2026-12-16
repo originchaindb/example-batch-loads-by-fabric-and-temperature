@@ -1,0 +1,29 @@
+[
+  [
+    {
+      "fabric": "Cotton",
+      "kg_total": 9
+    },
+    {
+      "fabric": "Linen",
+      "kg_total": 2
+    }
+  ],
+  [
+    {
+      "fabric": "Cotton",
+      "degrees": 30,
+      "load_kg": 4
+    },
+    {
+      "fabric": "Cotton",
+      "degrees": 40,
+      "load_kg": 5
+    },
+    {
+      "fabric": "Linen",
+      "degrees": 30,
+      "load_kg": 2
+    }
+  ]
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A",
+    "fabric": "Cotton",
+    "degrees": 40,
+    "kg": 3
+  },
+  {
+    "id": "B",
+    "fabric": "Cotton",
+    "degrees": 40,
+    "kg": 2
+  },
+  {
+    "id": "C",
+    "fabric": "Cotton",
+    "degrees": 30,
+    "kg": 4
+  },
+  {
+    "id": "D",
+    "fabric": "Linen",
+    "degrees": 30,
+    "kg": 2
+  }
+]
