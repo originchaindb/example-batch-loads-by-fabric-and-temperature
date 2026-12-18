@@ -1,6 +1,6 @@
 # Batch loads by fabric and temperature
 
-**Laundry services** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3708) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#batch-loads-by-fabric-and-temperature)
+**Laundry services** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3708)
 
 **Can we combine these laundry bags?** A laundry desk wants to plan machine loads. Matching the fabric alone could put items with different care instructions into one wash.
 
